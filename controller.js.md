@@ -1,13 +1,19 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
 
-### controller.js
+## controller.js
 
-Functions:
+### Functions:
 
 constructor(opts)
+
 appDidLoad()
+
 getMoreRecords(dataSource, highestPageRetrieved)
+
 handleSearchFormSubmit(value)
+
 handleMapClick(e)
+
 handleTopicHeaderClick(topic)
+
 goToDefaultAddress(address)

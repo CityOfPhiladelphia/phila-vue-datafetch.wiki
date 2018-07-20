@@ -1,16 +1,25 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
 
-### router.js
+## router.js
 
-Functions:
+### Functions:
 
 constructor(opts)
+
 activeTopicConfig()
+
 activeParcelLayer()
+
 makeHash(address, topic)
+
 getAddressFromState()
+
 hashChanged()
+
 routeToAddress(nextAddress)
+
 configForBasemap(key)
+
 routeToTopic(nextTopic, target)
+
 didGeocode()
