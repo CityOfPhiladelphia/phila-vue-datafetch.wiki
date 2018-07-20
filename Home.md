@@ -3,3 +3,5 @@
 ## What is phila-vue-datafetch?
 
 This repo contains a set of files originally created within the MapBoard repo.  They have been moved here so that they can be imported into any project.
+
+* [data-manager.js](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/data-manager.js)
