@@ -18,7 +18,9 @@ didFetchData(key, status, data, targetId)
 
 resetData()
 
-resetGeocode()
+### resetGeocode()
+this gets called when the current geocoded address is wiped out, such as
+when you click on the "Atlas" title and it navigates to an empty hash
 
 checkDataSourcesFetched(paths = [])
 
