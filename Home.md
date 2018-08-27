@@ -12,3 +12,5 @@ This repo contains a set of files originally created within the MapBoard repo.  
 ### Clients
 * [base-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/base-client.js)
 * [http-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/http-client.js)
+* [esri-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/esri-client.js)
+* [geocode-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/geocode-client.js)
