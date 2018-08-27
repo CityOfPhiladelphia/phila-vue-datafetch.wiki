@@ -8,3 +8,7 @@ This repo contains a set of files originally created within the MapBoard repo.  
 * [controller.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/controller.js)
 * [data-manager.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/data-manager.js)
 * [router.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/router.js)
+
+### Clients
+* [base-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/base-client.js)
+* [http-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/http-client.js)
