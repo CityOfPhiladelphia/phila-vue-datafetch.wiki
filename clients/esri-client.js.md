@@ -6,7 +6,7 @@
 
 #### fetch
 
-fetch is called if a datasource uses "type: 'esri'".  For example:
+The fetch() function is called if a datasource uses "type: 'esri'".  For example:
 
     export default {
       id: 'divisions',
@@ -31,7 +31,7 @@ The function takes the following parameters:
 
 #### fetchNearby
 
-fetchNearby is called if a datasource uses "type: 'esri-nearby'".  For example:
+The fetchNearby() function is called if a datasource uses "type: 'esri-nearby'".  For example:
 
     export default {
       id: 'neighboringProperties',
