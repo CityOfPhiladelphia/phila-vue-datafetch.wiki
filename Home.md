@@ -8,11 +8,16 @@ geocoding addresses and fetching data from APIs.
 By integrating it into a Vue.js project as a [plugin](https://vuejs.org/v2/guide/plugins.html), all of the functions can be called by any component of the project. See a full explanation in [Initialization](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Initialization).
 
 All of the library was originally part of the Vue.js library [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki).  The functions are currently specific to Philadelphia, because geocoding/data-fetching for Philadelphia is complicated by the fact that there are 2 sets
-of parcels (DOR parcels and Water Dept. parcels).  Click for more general information about [parcels](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Parcels).
+of parcels:
+* Dept. of Records (DOR) parcels
+* Phila Water Dept. (PWD) parcels
+
+Click for more general information about [parcels](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Parcels).
 
 (It is possible that all functions could be made more generic, or the library could be expanded include a simpler data-fetching system for projects that do not
 have to deal with the Philadelphia parcel issue.)
 
+### Files
 * [index.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/index.js)
 * [controller.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/controller.js)
 * [data-manager.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/data-manager.js)
