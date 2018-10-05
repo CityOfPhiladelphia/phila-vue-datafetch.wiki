@@ -6,7 +6,7 @@ phila-vue-datafetch is a library that can be imported into any Vue.js project, p
 geocoding addresses and fetching data from APIs.
 
 Integrating it into a Vue.js project should be fairly easy - all of the library was originally part of the Vue.js library [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki), and new projects that use the functions could follow the Mapboard system as
-explained in this wiki.
+explained in [Initialization](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/initialization).
 
 The functions are currently specific to Philadelphia, because geocoding/data-fetching for Philadelphia is complicated by the fact that there are 2 sets
 of parcels (DOR parcels and Water Dept. parcels).  Click for more general information about [parcels](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/parcels).
