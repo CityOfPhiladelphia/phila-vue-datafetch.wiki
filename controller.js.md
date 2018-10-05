@@ -2,6 +2,9 @@
 
 ## controller.js
 
+The controller holds basic functions that are needed for an app.  Many of these functions call other functions
+in router.js and data-manager.js
+
 ### Functions:
 
 constructor(opts)
