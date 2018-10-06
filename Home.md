@@ -47,4 +47,4 @@ For more info on the router functions, read [router.js](https://github.com/CityO
 
 ### The Store
 phila-vue-datafetch requires using Vuex (https://vuex.vuejs.org/) to create a "store", and it requires that
-certain objects are in the store.  See more info [here](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/store)
+certain objects are in the store.  See more info [here](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/store).
