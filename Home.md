@@ -22,15 +22,19 @@ After importing the phila-vue-datafetch library, you can call functions in it us
 
     this.$controller.HandleMapClick(e)
 
-The functions of the controller call functions in the DataManager and Router.
+The functions of the controller call functions in the dataManager and router.
 
-For more info on the controller functions, read [controller.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/controller.js)
+For more info on the controller functions, read [controller.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/controller.js).
 
 ### Data-Manager
-[data-manager.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/data-manager.js)
+The dataManager holds all functions for geocoding and fetching data from APIs.  These functions are not called by components, but only by functions of the controller.
+
+For more info on the dataManager funcitons, read [data-manager.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/data-manager.js).
 
 ### Router
-[router.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/router.js)
+The router holds functions for routing a website based on parameters in the url.
+
+For more info on the router functions, read [router.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/router.js)
 
 ### Clients
 * [base-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/base-client.js)
