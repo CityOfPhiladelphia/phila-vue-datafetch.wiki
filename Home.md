@@ -26,6 +26,9 @@ The functions of the controller call functions in the dataManager and router.
 
 For more info on the controller functions, read [controller.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/controller.js).
 
+### Initialization and Export
+The mixin "controllerMixin" is created and exported in [index.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/index.js).
+
 ### Data-Manager
 The dataManager holds all functions for geocoding and fetching data from APIs.  These functions are not called by components, but only by functions of the controller.
 
@@ -42,5 +45,6 @@ For more info on the router functions, read [router.js](https://github.com/CityO
 * [esri-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/esri-client.js)
 * [geocode-client.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/geocode-client.js)
 
-
-[index.js](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/index.js)
+### The Store
+phila-vue-datafetch requires using Vuex (https://vuex.vuejs.org/) to create a "store", and it requires that
+certain objects are in the store.  See more info [here](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/store)
