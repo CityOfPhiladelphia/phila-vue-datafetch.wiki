@@ -5,7 +5,8 @@
 phila-vue-datafetch (pvd) is a library that can be imported into any Vue.js project, providing a set of functions for
 geocoding addresses and fetching data from APIs.
 
-In a project that USES pvd, you would:
+pvd does not run code to initiate a Vue instance or Vuex store.  In a project that USES pvd, you would:
+
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-datafetch": "0.0.11", or in index.html add:
 
     <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.11/dist/phila-vue-datafetch.js></script>
