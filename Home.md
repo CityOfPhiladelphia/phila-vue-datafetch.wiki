@@ -13,7 +13,7 @@ pvd does not run code to initiate a Vue instance or Vuex store.  In a project th
 
 * Initiate the Vue instance and Vuex store, import the phila-vue-datafetch package, and use individual files from it
 
-By integrating it into a Vue.js project as a [plugin](https://vuejs.org/v2/guide/plugins.html), all of the functions can be called by any component of the project. See a full explanation in [Initialization](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Initialization).
+By integrating pvd into a Vue.js project as a [plugin](https://vuejs.org/v2/guide/plugins.html), all of the functions can be called by any component of the project. See a full explanation in [Initialization](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Initialization).
 
 ## Example
 
