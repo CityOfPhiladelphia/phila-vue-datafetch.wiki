@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
 
-## the Store
+## merging stores
 
 Since phila-vue-datafetch is not a vue project itself, it never runs the code to create a Vuex store itself:
 
