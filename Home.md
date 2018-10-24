@@ -1,13 +1,26 @@
-# Welcome to the phila-vue-datafetch wiki!
+# Welcome to the phila-vue-datafetch (pvd) wiki!
 
-## What is phila-vue-datafetch?
+## What is phila-vue-datafetch (pvd)?
 
-phila-vue-datafetch is a library that can be imported into any Vue.js project, providing a set of functions for
+phila-vue-datafetch (pvd) is a library that can be imported into any Vue.js project, providing a set of functions for
 geocoding addresses and fetching data from APIs.
+
+In a project that USES pvd, you would:
+* In package.json add the dependency "@cityofphiladelphia/phila-vue-datafetch": "0.0.11", or in index.html add:
+
+    <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.11/dist/phila-vue-datafetch.js></script>
+
+* Initiate the Vue instance and Vuex store, import the phila-vue-datafetch package, and use individual files from it
 
 By integrating it into a Vue.js project as a [plugin](https://vuejs.org/v2/guide/plugins.html), all of the functions can be called by any component of the project. See a full explanation in [Initialization](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Initialization).
 
-Everything in the phila-vue-datafetch library was originally part of the Vue.js library [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki).  The functions are currently specific to Philadelphia, because geocoding/data-fetching for Philadelphia is complicated by the fact that there are 2 sets
+## Example
+
+An example project exists at [pvd-example-app](https://github.com/CityOfPhiladelphia/pvd-example-app) and a live example app exists [here](http://pvd-example-app.s3-website-us-east-1.amazonaws.com/).
+
+## Philadelphia Specific
+
+The functions are currently specific to Philadelphia, because geocoding/data-fetching for Philadelphia is complicated by the fact that there are 2 sets
 of parcels:
 * Dept. of Records (DOR) parcels
 * Phila Water Dept. (PWD) parcels
