@@ -19,6 +19,7 @@ This library can be used as a [plugin](https://vuejs.org/v2/guide/plugins.html) 
       store
     });
 
-Then, any component in the Vue.js project can call anything from the phila-vue-datafetch library be calling:
+Then, any component in the Vue.js project can call anything from the phila-vue-datafetch library by calling:
 
   this.$controller.handleMapClick(e)...
+  this.$controller.handleSearchFormSubmit()...
