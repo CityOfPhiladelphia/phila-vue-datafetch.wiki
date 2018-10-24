@@ -9,7 +9,7 @@ pvd does not run code to initiate a Vue instance or Vuex store.  In a project th
 
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-datafetch": "0.0.11", or in index.html add:
 
-    <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.11/dist/phila-vue-datafetch.js></script>
+        <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.11/dist/phila-vue-datafetch.js></script>
 
 * Initiate the Vue instance and Vuex store, import the phila-vue-datafetch package, and use individual files from it
 
