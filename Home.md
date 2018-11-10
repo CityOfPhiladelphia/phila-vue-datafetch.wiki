@@ -13,6 +13,8 @@ fetching data from web APIs.  It uses specific custom places in the Vuex store f
 ![](https://s3.amazonaws.com/mapboard-images/phila-vue-datafetch/geocode.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/phila-vue-datafetch/parcels.JPG)
 
+## Usage
+
 pvd does not run code to initiate a Vue instance or Vuex store.  In a project that USES pvd, you would:
 
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-datafetch": "0.0.11", or in index.html add:
