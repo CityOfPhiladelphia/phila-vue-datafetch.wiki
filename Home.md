@@ -1,6 +1,6 @@
 # Welcome to the phila-vue-datafetch (pvd) wiki!
 
-## What is phila-vue-datafetch (pvd)?
+## What is phila-vue-datafetch ([@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch) in [npmjs.com](https://npmjs.com))?
 
 phila-vue-datafetch (pvd) is a library that can be imported into any Vue.js project, providing a set of functions for
 fetching data from web APIs.  It uses specific custom places in the Vuex store for retrived data, mainly:
