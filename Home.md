@@ -17,11 +17,11 @@ fetching data from web APIs.  It uses specific custom places in the Vuex store f
 
 pvd does not run code to initiate a Vue instance or Vuex store.  In a project that USES pvd, you would:
 
-* In package.json add the dependency "@cityofphiladelphia/phila-vue-datafetch": "0.0.11", or in index.html add:
+* In package.json add the dependency "@philly/vue-datafetch": "0.0.14", or in index.html add:
 
-        <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.11/dist/phila-vue-datafetch.js></script>
+        <script src=“//unpkg.com/@philly/vue-datafetch@0.0.14/dist/phila-vue-datafetch.js></script>
 
-* Initiate the Vue instance and Vuex store, import the phila-vue-datafetch package, and use individual files from it
+* Initiate the Vue instance and Vuex store, import the @philly/vue-datafetch package, and use individual files from it
 
 By integrating pvd into a Vue.js project as a [plugin](https://vuejs.org/v2/guide/plugins.html), all of the functions can be called by any component of the project. See a full explanation in [Initialization](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki/Initialization).
 
